@@ -1,0 +1,13 @@
+- possui index.html
+- possui o form.html
+- possui about.html
+- utiliza elementos HTML para estruturar o conteúdo, como regras de estilo e subpastas para imagens
+-utiliza regras de estilo CSS para formatar a apresentação visual dos elementos HTML
+FALTA:
+-utilizar javascript para prover dinamicidade à interação com o usuário
+
+<div class="sidebar">
+        <a class="active" href="index.html">Home</a>
+        <a href="form.html">Se inscreva!</a>
+        <a href="about.html">About us</a>
+    </div>
